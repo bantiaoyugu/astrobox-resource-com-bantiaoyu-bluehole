@@ -22,7 +22,7 @@
   "downloads": {
     "xmb10": {
       "version": "1.7.1",
-      "file_name": "downloads/com.bantiaoyu.bluehole-1.7.1.rpk",
+      "file_name": "downloads/小米手环10.rpk",
       "versionCode": 42,
       "sha256": "f419ad82e10fa02c41e63cfb5787141571d9ba361152b558d581cf1d0aa2d4e0",
       "updatelogs": [
@@ -34,7 +34,7 @@
     },
     "xmb10nfc": {
       "version": "1.7.1",
-      "file_name": "downloads/com.bantiaoyu.bluehole-1.7.1.rpk",
+      "file_name": "downloads/小米手环10-NFC.rpk",
       "versionCode": 42,
       "sha256": "f419ad82e10fa02c41e63cfb5787141571d9ba361152b558d581cf1d0aa2d4e0",
       "updatelogs": [
@@ -46,7 +46,7 @@
     },
     "xmb11": {
       "version": "1.7.1",
-      "file_name": "downloads/com.bantiaoyu.bluehole-1.7.1.rpk",
+      "file_name": "downloads/小米手环11.rpk",
       "versionCode": 42,
       "sha256": "f419ad82e10fa02c41e63cfb5787141571d9ba361152b558d581cf1d0aa2d4e0",
       "updatelogs": [
@@ -58,7 +58,7 @@
     },
     "xmb11nfc": {
       "version": "1.7.1",
-      "file_name": "downloads/com.bantiaoyu.bluehole-1.7.1.rpk",
+      "file_name": "downloads/小米手环11-NFC.rpk",
       "versionCode": 42,
       "sha256": "f419ad82e10fa02c41e63cfb5787141571d9ba361152b558d581cf1d0aa2d4e0",
       "updatelogs": [
