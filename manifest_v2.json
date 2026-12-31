@@ -24,7 +24,7 @@
       "version": "1.7.1",
       "file_name": "downloads/小米手环10.rpk",
       "versionCode": 42,
-      "sha256": "f419ad82e10fa02c41e63cfb5787141571d9ba361152b558d581cf1d0aa2d4e0",
+      "sha256": "1512df532edef106822fba085c86066f13c9de183141942e3315f12cbe1b7a4c",
       "updatelogs": [
         {
           "version": "1.7.1",
@@ -36,7 +36,7 @@
       "version": "1.7.1",
       "file_name": "downloads/小米手环10-NFC.rpk",
       "versionCode": 42,
-      "sha256": "f419ad82e10fa02c41e63cfb5787141571d9ba361152b558d581cf1d0aa2d4e0",
+      "sha256": "1512df532edef106822fba085c86066f13c9de183141942e3315f12cbe1b7a4c",
       "updatelogs": [
         {
           "version": "1.7.1",
@@ -48,7 +48,7 @@
       "version": "1.7.1",
       "file_name": "downloads/小米手环11.rpk",
       "versionCode": 42,
-      "sha256": "f419ad82e10fa02c41e63cfb5787141571d9ba361152b558d581cf1d0aa2d4e0",
+      "sha256": "1512df532edef106822fba085c86066f13c9de183141942e3315f12cbe1b7a4c",
       "updatelogs": [
         {
           "version": "1.7.1",
@@ -60,7 +60,7 @@
       "version": "1.7.1",
       "file_name": "downloads/小米手环11-NFC.rpk",
       "versionCode": 42,
-      "sha256": "f419ad82e10fa02c41e63cfb5787141571d9ba361152b558d581cf1d0aa2d4e0",
+      "sha256": "1512df532edef106822fba085c86066f13c9de183141942e3315f12cbe1b7a4c",
       "updatelogs": [
         {
           "version": "1.7.1",
@@ -84,10 +84,10 @@
       ]
     },
     "resourceCryptoV2": {
-      "xmb10": "f419ad82e10fa02c41e63cfb5787141571d9ba361152b558d581cf1d0aa2d4e0",
-      "xmb10nfc": "f419ad82e10fa02c41e63cfb5787141571d9ba361152b558d581cf1d0aa2d4e0",
-      "xmb11": "f419ad82e10fa02c41e63cfb5787141571d9ba361152b558d581cf1d0aa2d4e0",
-      "xmb11nfc": "f419ad82e10fa02c41e63cfb5787141571d9ba361152b558d581cf1d0aa2d4e0"
+      "xmb10": "1512df532edef106822fba085c86066f13c9de183141942e3315f12cbe1b7a4c",
+      "xmb10nfc": "1512df532edef106822fba085c86066f13c9de183141942e3315f12cbe1b7a4c",
+      "xmb11": "1512df532edef106822fba085c86066f13c9de183141942e3315f12cbe1b7a4c",
+      "xmb11nfc": "1512df532edef106822fba085c86066f13c9de183141942e3315f12cbe1b7a4c"
     }
   }
 }
