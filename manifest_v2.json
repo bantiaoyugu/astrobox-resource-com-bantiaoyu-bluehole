@@ -22,9 +22,9 @@
   "downloads": {
     "xmb10": {
       "version": "1.7.1",
-      "file_name": "downloads/小米手环10.rpk",
+      "file_name": "downloads/bluehole-1.7.1-Band10.rpk",
       "versionCode": 42,
-      "sha256": "1512df532edef106822fba085c86066f13c9de183141942e3315f12cbe1b7a4c",
+      "sha256": "93be3da9b63c201498a5ca241f2a298e873e86c4ee206cab8fa4331fdbb46323",
       "updatelogs": [
         {
           "version": "1.7.1",
@@ -34,9 +34,9 @@
     },
     "xmb10nfc": {
       "version": "1.7.1",
-      "file_name": "downloads/小米手环10-NFC.rpk",
+      "file_name": "downloads/bluehole-1.7.1-Band10-NFC.rpk",
       "versionCode": 42,
-      "sha256": "1512df532edef106822fba085c86066f13c9de183141942e3315f12cbe1b7a4c",
+      "sha256": "93be3da9b63c201498a5ca241f2a298e873e86c4ee206cab8fa4331fdbb46323",
       "updatelogs": [
         {
           "version": "1.7.1",
@@ -46,9 +46,9 @@
     },
     "xmb11": {
       "version": "1.7.1",
-      "file_name": "downloads/小米手环11.rpk",
+      "file_name": "downloads/bluehole-1.7.1-Band11.rpk",
       "versionCode": 42,
-      "sha256": "1512df532edef106822fba085c86066f13c9de183141942e3315f12cbe1b7a4c",
+      "sha256": "93be3da9b63c201498a5ca241f2a298e873e86c4ee206cab8fa4331fdbb46323",
       "updatelogs": [
         {
           "version": "1.7.1",
@@ -58,9 +58,9 @@
     },
     "xmb11nfc": {
       "version": "1.7.1",
-      "file_name": "downloads/小米手环11-NFC.rpk",
+      "file_name": "downloads/bluehole-1.7.1-Band11-NFC.rpk",
       "versionCode": 42,
-      "sha256": "1512df532edef106822fba085c86066f13c9de183141942e3315f12cbe1b7a4c",
+      "sha256": "93be3da9b63c201498a5ca241f2a298e873e86c4ee206cab8fa4331fdbb46323",
       "updatelogs": [
         {
           "version": "1.7.1",
@@ -84,10 +84,10 @@
       ]
     },
     "resourceCryptoV2": {
-      "xmb10": "1512df532edef106822fba085c86066f13c9de183141942e3315f12cbe1b7a4c",
-      "xmb10nfc": "1512df532edef106822fba085c86066f13c9de183141942e3315f12cbe1b7a4c",
-      "xmb11": "1512df532edef106822fba085c86066f13c9de183141942e3315f12cbe1b7a4c",
-      "xmb11nfc": "1512df532edef106822fba085c86066f13c9de183141942e3315f12cbe1b7a4c"
+      "xmb10": "93be3da9b63c201498a5ca241f2a298e873e86c4ee206cab8fa4331fdbb46323",
+      "xmb10nfc": "93be3da9b63c201498a5ca241f2a298e873e86c4ee206cab8fa4331fdbb46323",
+      "xmb11": "93be3da9b63c201498a5ca241f2a298e873e86c4ee206cab8fa4331fdbb46323",
+      "xmb11nfc": "93be3da9b63c201498a5ca241f2a298e873e86c4ee206cab8fa4331fdbb46323"
     }
   }
 }
